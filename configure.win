@@ -20,7 +20,7 @@ sed "s/@MAKE_JOBS@/${make_jobs}/" Makevars.win.in > Makevars.win
 # itkgit=https://github.com/InsightSoftwareConsortium/ITK
 # itktag=81c14ce858a530699ee2fbf7fa48b884ad26b984
 itkgit=https://github.com/InsightSoftwareConsortium/ITK.git
-itktag=20edc269b1d9bf9ff27a34db40a438b1b3044f3c # April 28, 2025
+itktag=f51594ad88194a72cdc06a314dafff709fcdc2e9 # v5.4.5: the ITK that ANTs b53aad3 and ANTsPy build with
 mkdir itks itkb
 # as per https://discourse.itk.org/t/path-length-limitation-in-windows-lifted/545/12
 mkdir -p ../data
